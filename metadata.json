@@ -1,0 +1,6 @@
+{
+  "name": "WordWander Quest",
+  "description": "An infinite procedural word-search puzzle adventure game with beautiful journeys, high-contrast M3 themes, offline progress tracking, and full AdMob monetization integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

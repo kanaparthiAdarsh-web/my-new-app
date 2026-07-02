@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central Group with slight scale and translate to center the foreground (which is 72x72 inside a 108x108 frame) -->
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        
+        <!-- Tile 1 (Top Left) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 12 12 h 18 a 4 4 0 0 1 4 4 v 18 a 4 4 0 0 1 -4 4 h -18 a 4 4 0 0 1 -4 -4 v -18 a 4 4 0 0 1 4 -4 Z" />
+        <!-- Letter "W" inside Tile 1 -->
+        <path
+            android:fillColor="#1E1B4B"
+            android:pathData="M 16,19 L 19,31 L 21,31 L 23,24 L 25,31 L 27,31 L 30,19 L 28,19 L 26,28 L 24,19 L 22,19 L 20,28 L 18,19 Z" />
+
+        <!-- Tile 2 (Top Right) -->
+        <path
+            android:fillColor="#FBBF24"
+            android:pathData="M 42 12 h 18 a 4 4 0 0 1 4 4 v 18 a 4 4 0 0 1 -4 4 h -18 a 4 4 0 0 1 -4 -4 v -18 a 4 4 0 0 1 4 -4 Z" />
+        <!-- Letter "O" inside Tile 2 -->
+        <path
+            android:fillColor="#4C1D95"
+            android:pathData="M 51,19 C 48,19 46,21 46,25 C 46,29 48,31 51,31 C 54,31 56,29 56,25 C 56,21 54,19 51,19 Z M 51,21 C 53,21 54,22 54,25 C 54,28 53,29 51,29 C 49,29 48,28 48,25 C 48,22 49,21 51,21 Z" />
+
+        <!-- Connection Path Line -->
+        <path
+            android:strokeColor="#FBBF24"
+            android:strokeWidth="4"
+            android:strokeLineCap="round"
+            android:pathData="M 21 30 L 51 30 L 51 54 L 21 54" />
+
+        <!-- Tile 3 (Bottom Left) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 12 42 h 18 a 4 4 0 0 1 4 4 v 18 a 4 4 0 0 1 -4 4 h -18 a 4 4 0 0 1 -4 -4 v -18 a 4 4 0 0 1 4 -4 Z" />
+        <!-- Letter "R" inside Tile 3 -->
+        <path
+            android:fillColor="#1E1B4B"
+            android:pathData="M 16,49 H 22 C 24,49 26,50 26,52 C 26,54 24,55 22,55 H 18 V 61 H 16 Z M 18,51 H 21 C 22,51 23,51 23,52 C 23,53 22,53 21,53 H 18 Z M 21,55 L 25,61 H 23 L 20,55 Z" />
+
+        <!-- Tile 4 (Bottom Right) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 42 42 h 18 a 4 4 0 0 1 4 4 v 18 a 4 4 0 0 1 -4 4 h -18 a 4 4 0 0 1 -4 -4 v -18 a 4 4 0 0 1 4 -4 Z" />
+        <!-- Letter "D" inside Tile 4 -->
+        <path
+            android:fillColor="#1E1B4B"
+            android:pathData="M 46,49 H 51 C 54,49 56,51 56,55 C 56,59 54,61 51,61 H 46 Z M 48,51 V 59 H 51 C 53,59 54,58 54,55 C 54,52 53,51 51,51 Z" />
+            
+    </group>
+</vector>
